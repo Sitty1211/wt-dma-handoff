@@ -42,3 +42,8 @@
 先把只读构建和一次有界 Observe 跑通，确认自己的游戏版本、profile、runtime 和唯一 DMA owner 都没有问题。之后一次只选一个缺口继续，别同时改来源、求解、控制和菜单。
 
 比较合适的下一步是严格接入 selected bundle 的只读 preview consumer，或者补同 slot 的 actual/desired motor 来源。无论选哪一个，都先保留当前的同帧、身份、时间、租约和最终复核。
+# 公开资料归档
+
+资料快照放在[资料](资料/README.md)：包括主仓库当前文档和 2026-12-18 的 markdown handoff。
+
+这次上传的是公开可交接的文档数据，不是完整运行环境。原始 DMA 采集、runtime、设备参数、模型、凭据、游戏文件和二进制都没有上传。
