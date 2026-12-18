@@ -1,0 +1,13 @@
+# Local/private material
+runtime/
+local/
+evidence/
+build/
+.vs/
+*.user
+*.suo
+*.pdb
+*.dll
+*.exe
+*.jsonl
+*.bin
